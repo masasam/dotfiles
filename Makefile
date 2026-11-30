@@ -35,7 +35,7 @@ PACKAGES	+= jc fx httpie bash-language-server editorconfig-core-c hexedit tldr
 PACKAGES	+= pv perl-net-ip lshw xdotool sshuttle packer libreoffice-fresh-ja
 PACKAGES	+= ast-grep dosfstools unzip zig zls gitleaks reflector ghq biome
 PACKAGES	+= spotify-launcher lximage-qt ruby-lsp python-lsp-server
-PACKAGES	+= tailwindcss-language-server
+PACKAGES	+= tailwindcss-language-server python-openpyxl
 
 PACMAN		:= sudo pacman -S --needed
 SYSTEMD_ENABLE	:= sudo systemctl --now enable
