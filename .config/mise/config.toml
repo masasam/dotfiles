@@ -3,7 +3,7 @@ _.file = { path = "~/.config/mise/secrets.toml", redact = true }
 
 [tools]
 atlas = "1.4.0"
-aws-cli = { version = "2.42.5", symlink_bins = "true" }
+aws-cli = { version = "2.42.6", symlink_bins = "true" }
 bun = "1.4.5"
 cf = "8.19.0"
 claude-code = "2.1.332"
@@ -30,14 +30,14 @@ node = "26.13.1"
 "npm:pnpm" = "12.23.0"
 "npm:ts-node" = "10.9.2"
 "npm:typescript" = "7.0.2"
-opencode = { version = "2.4.2", allow_builds = ["@opencode/cli"] }
+opencode = { version = "2.4.3", allow_builds = ["@opencode/cli"] }
 pi = "1.7.0"
 ruff = "0.17.6"
 stripe-cli = "1.55.15"
 trdsql = "1.2.3"
 uv = "0.13.10"
 yay = "13.1.0"
-youtube-dl = "2026.11.06"
+youtube-dl = "2026.11.29"
 zls = "0.17.0"
 "npm:@agentclientprotocol/codex-acp" = "2.12.1"
 agy = "1.5.20"
