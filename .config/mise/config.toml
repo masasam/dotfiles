@@ -3,11 +3,11 @@ _.file = { path = "~/.config/mise/secrets.toml", redact = true }
 
 [tools]
 atlas = "1.4.0"
-aws-cli = { version = "2.43.1", symlink_bins = "true" }
+aws-cli = { version = "2.43.2", symlink_bins = "true" }
 bun = "1.4.5"
 cf = "8.19.0"
 claude-code = "2.1.334"
-codex = "0.172.0"
+codex = "0.173.0"
 deno = "2.9.8"
 duckdb = "2.0.1"
 erlang = "29.1.3"
@@ -21,9 +21,9 @@ kind = "0.33.0"
 lua-language-server = "3.19.2"
 marp-cli = "4.5.1"
 node = "26.14.0"
-"npm:@github/copilot" = "1.0.118"
+"npm:@github/copilot" = "1.0.119"
 # Use official native releases, avoiding npm's unrelated cross-platform SDK dependencies.
-"github:github/copilot-language-server-release" = { version = "1.575.0", asset_pattern = "copilot-language-server-{{ os(macos='darwin', windows='win32') }}-{{ arch(x64='x64', arm64='arm64') }}-*.zip", filter_bins = "copilot-language-server" }
+"github:github/copilot-language-server-release" = { version = "1.576.0", asset_pattern = "copilot-language-server-{{ os(macos='darwin', windows='win32') }}-{{ arch(x64='x64', arm64='arm64') }}-*.zip", filter_bins = "copilot-language-server" }
 "npm:@googleworkspace/cli" = "0.22.5"
 "npm:oxlint" = "1.96.0"
 "npm:playwright" = "1.65.2"
@@ -39,5 +39,5 @@ uv = "0.13.12"
 yay = "13.1.0"
 youtube-dl = "2026.11.29"
 zls = "0.17.0"
-"npm:@agentclientprotocol/codex-acp" = "2.12.1"
-agy = "1.5.21"
+"npm:@agentclientprotocol/codex-acp" = "2.13.0"
+agy = "1.5.22"
