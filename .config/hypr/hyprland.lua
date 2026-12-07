@@ -19,7 +19,7 @@ local context = {
     programs = {
         terminal     = "foot",
         file_manager = "pcmanfm-qt",
-        menu         = "pkill fuzzel || fuzzel",
+        menu         = [[pkill -x fuzzel || PATH="$HOME/.local/bin:$PATH" fuzzel]],
     },
 }
 

@@ -289,6 +289,7 @@ workstationctl: ${HOME}/.local ## Deploy Python workstation utilities
 	chmod a+x ${PWD}/.config/workstationctl/workstationctl.py
 	mkdir -p ${HOME}/.local/bin
 	$(SAFE_LINK) ${PWD}/.config/workstationctl/workstationctl.py ${HOME}/.local/bin/workstationctl
+	$(SAFE_LINK) ${PWD}/.config/workstationctl/prune_yay_cache.py ${HOME}/.local/bin/yay-cache-prune
 
 workspace-toggle: ## Build Hyprland workspace window toggle
 	cargo build --locked --release --manifest-path ${PWD}/.config/hypr/workspace-toggle/Cargo.toml
