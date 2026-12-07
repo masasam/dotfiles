@@ -71,7 +71,6 @@ browserpass-firefox
 btop
 btrfs-progs
 bubblewrap
-bun
 bzip2
 c-ares
 ca-certificates
@@ -88,6 +87,7 @@ cef
 cfitsio
 check
 cifs-utils
+cjson
 clang
 clang-libs
 clang20
@@ -320,7 +320,6 @@ gtop
 gts
 guetzli
 guile
-gumbo-parser
 gupnp
 gupnp-igd
 gvfs
@@ -486,6 +485,7 @@ haskell-prettyprinter-compat-ansi-wl-pprint
 haskell-primitive
 haskell-psqueues
 haskell-quickcheck
+haskell-quote-quot
 haskell-random
 haskell-recv
 haskell-regex-base
@@ -524,9 +524,11 @@ haskell-tagsoup
 haskell-tasty
 haskell-tasty-hunit
 haskell-tasty-lua
+haskell-template-haskell-lift
 haskell-temporary
 haskell-terminal-size
 haskell-texmath
+haskell-text-builder-linear
 haskell-text-conversions
 haskell-text-icu
 haskell-text-iso8601
@@ -573,6 +575,7 @@ haskell-xml
 haskell-xml-conduit
 haskell-xml-types
 haskell-yaml
+haskell-yamlet
 haskell-zip-archive
 haskell-zlib
 hdf5
@@ -881,6 +884,7 @@ libraw1394
 libreoffice-fresh
 libreoffice-fresh-ja
 librevenge
+librist
 librsvg
 librsync
 libsamplerate
@@ -1008,7 +1012,6 @@ linux-firmware-radeon
 linux-firmware-realtek
 linux-firmware-ti
 linux-firmware-whence
-litehtml
 lld
 lld20
 lld21
@@ -1385,7 +1388,6 @@ qt5ct
 qt6-base
 qt6-declarative
 qt6-svg
-qt6-tools
 qt6-translations
 qt6-wayland
 qt6ct

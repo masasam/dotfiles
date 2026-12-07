@@ -1,6 +1,8 @@
 export PATH := ${HOME}/.local/bin:${HOME}/.local/share/mise/shims:/usr/local/bin:/usr/local/sbin:/usr/bin
 export GOPATH := ${HOME}
 
+ARCHLINUX_BACKUP_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))archlinux
+
 BASE_PKGS	:= filesystem gcc-libs glibc bash coreutils file findutils gawk grep
 BASE_PKGS	+= util-linux bzip2 gzip xz licenses pacman systemd systemd-sysvcompat
 BASE_PKGS	+= iputils iproute2 autoconf automake binutils bison fakeroot flex gcc
@@ -44,7 +46,7 @@ SAFE_SYSTEM_LINK := sudo python3 ${PWD}/.config/workstationctl/workstationctl.py
 ZIG_CACHE	:= ${PWD}/.cache/zig
 
 .DEFAULT_GOAL := help
-.PHONY: all allinstall allupdate allbackup git-hooks doctor backups restore-plan mise-secrets
+.PHONY: all allinstall allupdate allbackup backup git-hooks doctor backups restore-plan mise-secrets
 .PHONY: neomutt-oauth-authorize neomutt-oauth-test tts ocr thinkpad-audio relay check-relay
 .PHONY: check check-hypr check-workspace-toggle check-dotctl check-deskctl check-zshctl check-tts check-ocr
 .PHONY: check-format check-lint check-emacs check-zsh check-foot check-waybar check-workstationctl
@@ -593,9 +595,10 @@ dvd: # Backup dvd media
 	$(PACMAN) libdvdcss dvdbackup
 
 backup: ## Backup arch linux packages
-	mkdir -p ${PWD}/archlinux
-	pacman -Qnq > ${PWD}/archlinux/pacmanlist
-	pacman -Qqem > ${PWD}/archlinux/aurlist
+	set -e
+	mkdir -p "$(ARCHLINUX_BACKUP_DIR)"
+	pacman -Qnq > "$(ARCHLINUX_BACKUP_DIR)/pacmanlist"
+	pacman -Qqem > "$(ARCHLINUX_BACKUP_DIR)/aurlist"
 
 update: ## Update arch linux packages and save packages cache 3 generations
 	python3 ${PWD}/.config/workstationctl/workstationctl.py archupdate
