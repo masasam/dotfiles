@@ -3,10 +3,10 @@ _.file = { path = "~/.config/mise/secrets.toml", redact = true }
 
 [tools]
 atlas = "1.4.0"
-aws-cli = { version = "2.43.3", symlink_bins = "true" }
+aws-cli = { version = "2.43.4", symlink_bins = "true" }
 bun = "1.4.5"
 cf = "8.19.0"
-claude-code = "2.1.337"
+claude-code = "2.1.339"
 codex = "0.174.0"
 deno = "2.9.8"
 duckdb = "2.0.1"
@@ -16,12 +16,12 @@ elixir-ls = { version = "0.31.1", symlink_bins = "true" }
 firebase = "15.38.1"
 gcloud = "594.0.1"
 herdr = "0.9.5"
-hugo = "0.171.1"
+hugo = "0.171.2"
 kind = "0.33.0"
 lua-language-server = "3.19.2"
 marp-cli = "4.5.1"
 node = "26.14.0"
-"npm:@github/copilot" = "1.0.121"
+"npm:@github/copilot" = "1.0.122"
 # Use official native releases, avoiding npm's unrelated cross-platform SDK dependencies.
 "github:github/copilot-language-server-release" = { version = "1.577.0", asset_pattern = "copilot-language-server-{{ os(macos='darwin', windows='win32') }}-{{ arch(x64='x64', arm64='arm64') }}-*.zip", filter_bins = "copilot-language-server" }
 "npm:@googleworkspace/cli" = "0.22.5"
@@ -33,7 +33,7 @@ node = "26.14.0"
 opencode = { version = "2.4.5", allow_builds = ["@opencode/cli"] }
 pi = "1.8.0"
 ruff = "0.17.6"
-stripe-cli = "1.56.0"
+stripe-cli = "1.56.1"
 trdsql = "1.2.3"
 uv = "0.13.13"
 yay = "13.1.0"

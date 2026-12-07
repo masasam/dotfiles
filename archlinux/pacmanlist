@@ -723,6 +723,7 @@ libcgif
 libcloudproviders
 libcmis
 libcolord
+libcrypto-awslc
 libcss
 libcups
 libcupsfilters
