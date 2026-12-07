@@ -11,6 +11,7 @@ The top left shows icons corresponding to workspaces 1 to 10.
 ![codex2](https://raw.githubusercontent.com/masasam/image/image/codex2.png)
 
 Clicking on the notification will take you to the corresponding codex.
+The codex notification sound is the sound of a microwave oven.
 
 ![terminal](https://raw.githubusercontent.com/masasam/image/image/terminal.png)
 
