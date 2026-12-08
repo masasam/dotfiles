@@ -23,7 +23,7 @@ marp-cli = "4.5.1"
 node = "26.14.0"
 "npm:@github/copilot" = "1.0.122"
 # Use official native releases, avoiding npm's unrelated cross-platform SDK dependencies.
-"github:github/copilot-language-server-release" = { version = "1.577.0", asset_pattern = "copilot-language-server-{{ os(macos='darwin', windows='win32') }}-{{ arch(x64='x64', arm64='arm64') }}-*.zip", filter_bins = "copilot-language-server" }
+"github:github/copilot-language-server-release" = { version = "1.578.0", asset_pattern = "copilot-language-server-{{ os(macos='darwin', windows='win32') }}-{{ arch(x64='x64', arm64='arm64') }}-*.zip", filter_bins = "copilot-language-server" }
 "npm:@googleworkspace/cli" = "0.22.5"
 "npm:oxlint" = "1.97.0"
 "npm:playwright" = "1.65.2"
@@ -40,4 +40,4 @@ yay = "13.1.0"
 youtube-dl = "2026.11.29"
 zls = "0.17.0"
 "npm:@agentclientprotocol/codex-acp" = "2.13.0"
-agy = "1.5.25"
+agy = "1.5.26"
