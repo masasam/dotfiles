@@ -36,8 +36,9 @@ PACKAGES	+= mission-center pass gitui sqlitebrowser git-delta speedtest-cli
 PACKAGES	+= jc fx httpie bash-language-server editorconfig-core-c hexedit tldr
 PACKAGES	+= pv perl-net-ip lshw xdotool sshuttle packer libreoffice-fresh-ja
 PACKAGES	+= ast-grep dosfstools unzip zig zls gitleaks reflector ghq biome
-PACKAGES	+= spotify-launcher lximage-qt ruby-lsp python-lsp-server
-PACKAGES	+= tailwindcss-language-server python-openpyxl
+PACKAGES	+= spotify-launcher lximage-qt ruby-lsp python-lsp-server gnumeric
+PACKAGES	+= tailwindcss-language-server python-openpyxl python-xlsxwriter
+PACKAGES	+= python-pandas
 
 PACMAN		:= sudo pacman -S --needed
 SYSTEMD_ENABLE	:= sudo systemctl --now enable
