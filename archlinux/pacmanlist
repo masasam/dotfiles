@@ -267,11 +267,13 @@ gnome-keyring
 gnome-sound-recorder
 gnome-themes-extra
 gnulib-l10n
+gnumeric
 gnupg
 gnutls
 go
 gobject-introspection
 gobject-introspection-runtime
+goffice
 gopls
 gperftools
 gpgme
@@ -639,7 +641,6 @@ jemalloc
 jhead
 jpegoptim
 jq
-js128
 js140
 json-c
 json-glib
@@ -664,6 +665,7 @@ kyotocabinet
 l-smash
 lame
 lapack
+lasem
 layer-shell-qt
 lazygit
 lcms2
@@ -780,6 +782,7 @@ libgit2
 libglvnd
 libgomp
 libgpg-error
+libgsf
 libgudev
 libgusb
 libhandy
@@ -903,6 +906,7 @@ libsndfile
 libsodium
 libsoup3
 libsoxr
+libspectre
 libspelling
 libspiro
 libsrtp
@@ -1234,6 +1238,7 @@ python-colorama
 python-coverage
 python-cryptography
 python-cssselect
+python-dateutil
 python-dbfread
 python-dbus
 python-dbusmock
@@ -1290,6 +1295,7 @@ python-olefile
 python-openpyxl
 python-ordered-set
 python-packaging
+python-pandas
 python-paramiko
 python-parsedatetime
 python-parso
@@ -1369,6 +1375,7 @@ python-wheel
 python-wrapt
 python-xlib
 python-xlrd
+python-xlsxwriter
 python-xmltodict
 python-yaml
 python-zipp
