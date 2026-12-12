@@ -1,4 +1,4 @@
-;;; package --- 97gptel.el -*- lexical-binding: t; -*-
+;;; package --- 98gptel.el -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 ;;(setq debug-on-error t)
@@ -33,4 +33,4 @@
 ;; Local Variables:
 ;; byte-compile-warnings: (not free-vars)
 ;; End:
-;;; 97gptel.el ends here
+;;; 98gptel.el ends here

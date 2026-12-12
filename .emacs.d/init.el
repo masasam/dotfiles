@@ -42,7 +42,7 @@
 (let* ((required-packages
 	'(ace-window aggressive-indent agent-shell ast-grep auto-compile avy beginend
 	  bind-key browse-at-remote cape catppuccin-theme consult consult-dir
-	  consult-ghq copilot corfu csv-mode dashboard dmacro deadgrep difftastic
+	  consult-ghq corfu csv-mode dashboard dmacro deadgrep difftastic
 	  diff-hl dockerfile-mode dracula-theme dumb-jump easy-hugo easy-jekyll
 	  edit-indirect editorconfig-generate eldoc-box elisp-slime-nav
 	  embark embark-consult espy exec-path-from-shell expreg
