@@ -95,9 +95,17 @@
 (smart-jump-setup-default-registers)
 
 
-;; yesnippet
-(require 'yasnippet)
-(yas-global-mode 1)
+;; Scratch also runs prog-mode-hook during startup.  Wait for a real file
+;; or two seconds of idle time, whichever comes first.
+(defun my/load-yasnippet ()
+  (require 'yasnippet))
+
+(use-package yasnippet
+  :defer 2
+  :init (add-hook 'find-file-hook #'my/load-yasnippet)
+  :config
+  (remove-hook 'find-file-hook #'my/load-yasnippet)
+  (yas-global-mode 1))
 
 
 ;; ggtags

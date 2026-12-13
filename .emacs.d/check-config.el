@@ -3,9 +3,9 @@
 (let* ((config-directory
         (file-name-directory (or load-file-name buffer-file-name)))
        (files
-        (cons (expand-file-name "init.el" config-directory)
-              (directory-files-recursively
-               (expand-file-name "inits" config-directory) "\\.el\\'"))))
+        (append (directory-files config-directory t "\\`\\(?:early-\\)?init\\.el\\'")
+                (directory-files-recursively
+                 (expand-file-name "inits" config-directory) "\\.el\\'"))))
   (dolist (file files)
     (with-temp-buffer
       (insert-file-contents file)

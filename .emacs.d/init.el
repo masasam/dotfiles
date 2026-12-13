@@ -27,7 +27,8 @@
 
 ;; Interactive Emacs normally activates packages before reading init.el.
 ;; Keep explicit initialization for batch runs and disabled auto-activation.
-(unless (bound-and-true-p package--initialized)
+(unless (or (bound-and-true-p package--initialized)
+            (bound-and-true-p package-activated-list))
   (package-initialize))
 
 

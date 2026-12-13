@@ -42,12 +42,21 @@ Keep the credential in memory; never save it through Custom or log it."
   (my/remoto-use-gh-auth))
 
 
+(defun my/load-diff-hl ()
+  (require 'diff-hl))
+
 (use-package diff-hl
+  :defer t
   :init
+  (add-hook 'find-file-hook #'my/load-diff-hl)
+  (add-hook 'vc-dir-mode-hook #'my/load-diff-hl)
+  :config
+  (remove-hook 'find-file-hook #'my/load-diff-hl)
+  (remove-hook 'vc-dir-mode-hook #'my/load-diff-hl)
   (add-hook 'magit-post-refresh-hook 'diff-hl-magit-post-refresh)
-  (global-diff-hl-mode)
-  (global-diff-hl-show-hunk-mouse-mode)
-  (diff-hl-margin-mode))
+  (global-diff-hl-mode 1)
+  (global-diff-hl-show-hunk-mouse-mode 1)
+  (diff-hl-margin-mode 1))
 
 
 ;; The bindings mode installs autoloaded commands without loading Magit.
