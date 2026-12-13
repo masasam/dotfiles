@@ -3,7 +3,6 @@ _.file = { path = "~/.config/mise/secrets.toml", redact = true }
 
 [tools]
 atlas = "1.4.0"
-aws-cli = { version = "2.43.7", symlink_bins = "true" }
 bun = "1.4.5"
 claude-code = "2.1.346"
 codex = "0.177.4"
@@ -35,3 +34,4 @@ oxlint = "1.97.0"
 pnpm = "12.29.0"
 cloudflare-cf = "1.1.0"
 playwright = "1.66.0"
+awscli = "2.43.7"
