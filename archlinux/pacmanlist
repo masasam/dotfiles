@@ -274,6 +274,7 @@ go
 gobject-introspection
 gobject-introspection-runtime
 goffice
+googleworkspace-cli
 gopls
 gperftools
 gpgme
