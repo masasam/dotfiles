@@ -54,7 +54,7 @@
 	  keychain-environment macrostep magit marginalia markdown-mode
 	  material-theme minions nginx-mode openwith orderless org package-lint
 	  package-lint-flymake page-break-lines pass password-generator popper
-	  puni python-mode quickrun rake realgud realgud-byebug remoto
+	  puni python-mode quickrun rake realgud realgud-byebug
 	  apheleia restclient restclient-test rust-mode lua-ts-mode sly
 	  smart-jump shackle symbol-overlay tldr toml-mode trashed tree-sitter
 	  tree-sitter-langs verb vertico volatile-highlights
