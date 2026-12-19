@@ -479,7 +479,7 @@ pgcli: ## Init pgcli
 	$(SAFE_LINK) ${HOME}/backup/$@ ${HOME}/.config/$@
 
 gcloud: ## Install google cloud SDK and setting
-	$(PACMAN) $@ kubectl kubectx kustomize helm stern
+	$(PACMAN) kubectl kubectx kustomize helm stern
 	$(SAFE_LINK) ${HOME}/backup/gcloud ${HOME}/.config/gcloud
 
 minikube: ## Setup minikube with kvm2
