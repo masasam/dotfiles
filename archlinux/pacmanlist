@@ -717,7 +717,6 @@ libcanberra
 libcap
 libcap-ng
 libcbor
-libcddb
 libcdio
 libcdio-paranoia
 libcdr
@@ -1129,7 +1128,6 @@ ocl-icd
 ollama
 onetbb
 oniguruma
-openai-codex
 openal
 opencore-amr
 opencv
