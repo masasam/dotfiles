@@ -220,7 +220,6 @@ gc
 gcab
 gcc
 gcc-fortran
-gcc-libs
 gcr
 gcr-4
 gd
@@ -851,7 +850,6 @@ libnotify
 libnsl
 libnumbertext
 libnvme
-libobjc
 libodfgen
 libogg
 libomxil-bellagio
