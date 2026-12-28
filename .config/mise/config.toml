@@ -14,7 +14,7 @@ elixir-ls = { version = "0.31.1", symlink_bins = "true" }
 firebase = "16.0.1"
 gcloud = "596.0.2"
 herdr = "0.9.5"
-hugo = "0.173.1"
+hugo = "0.173.2"
 kind = "0.33.0"
 lua-language-server = "3.19.4"
 marp-cli = "4.5.1"
