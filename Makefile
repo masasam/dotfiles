@@ -535,10 +535,6 @@ bluetooth: # Setup bluetooth
 	$(SYSTEMD_ENABLE) bluetooth.service
 	$(SAFE_SYSTEM_LINK) ${PWD}/etc/bluetooth/main.conf /etc/bluetooth/main.conf
 
-aws: ${HOME}/.local ## Init aws cli
-	mise use -g aws-cli
-	$(SAFE_LINK) ${PWD}/.$@ ${HOME}/.$@
-
 tmuxp: ${HOME}/.local ## Install tmuxp
 	$(PACMAN) $@
 	$(SAFE_LINK) ${PWD}/.config/main.yaml ${HOME}/.config/main.yaml
